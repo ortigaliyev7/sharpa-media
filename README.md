@@ -27,6 +27,7 @@ Kuniga 2 ta: ertalab «fakt» (🧠), kechqurun «hack» (💡). Izoh — `capti
 | 12 | `fakt-012` — texnologiya: birinchi sayt, SMS, sichqoncha | `hack-012` — pul: 50/30/20, 24 soat, obunalar |
 | 13 | `fakt-013` — zebra, fil, kriket | `hack-013` — vaqt: ekran vaqti, fokus, vaqt kapsulasi |
 | 14 | `fakt-014` — YUNESKO: Navro‘z, palov, Shashmaqom | `hack-014` — Windows: Win+., Ctrl+Shift+Esc, Win+D |
+| 15 | `fakt-015` — Kosmos: Saturn suzadi, Yupiter, Venerada kun > yil | `hack-015` — Telegram: chatni qadash, tez reaksiya, o‘yinlar (soft) |
 
 Keyingi hafta mavzulari va qoidalar: Sharpa repodagi `promo/fakt/PLAN.md`.
 
