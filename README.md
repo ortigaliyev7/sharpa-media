@@ -28,6 +28,7 @@ Kuniga 2 ta: ertalab «fakt» (🧠), kechqurun «hack» (💡). Izoh — `capti
 | 13 | `fakt-013` — zebra, fil, kriket | `hack-013` — vaqt: ekran vaqti, fokus, vaqt kapsulasi |
 | 14 | `fakt-014` — YUNESKO: Navro‘z, palov, Shashmaqom | `hack-014` — Windows: Win+., Ctrl+Shift+Esc, Win+D |
 | 15 | `fakt-015` — Kosmos: Saturn suzadi, Yupiter, Venerada kun > yil | `hack-015` — Telegram: chatni qadash, tez reaksiya, o‘yinlar (soft) |
+| 16 | `fakt-016` — Dengiz: ko‘k kit yuragi, miyasiz meduza, dengiz oti | `hack-016` — Telefon: tez skrinshot, uzun skrinshot, ekranni yozish |
 
 Keyingi hafta mavzulari va qoidalar: Sharpa repodagi `promo/fakt/PLAN.md`.
 
