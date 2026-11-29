@@ -29,6 +29,7 @@ Kuniga 2 ta: ertalab «fakt» (🧠), kechqurun «hack» (💡). Izoh — `capti
 | 14 | `fakt-014` — YUNESKO: Navro‘z, palov, Shashmaqom | `hack-014` — Windows: Win+., Ctrl+Shift+Esc, Win+D |
 | 15 | `fakt-015` — Kosmos: Saturn suzadi, Yupiter, Venerada kun > yil | `hack-015` — Telegram: chatni qadash, tez reaksiya, o‘yinlar (soft) |
 | 16 | `fakt-016` — Dengiz: ko‘k kit yuragi, miyasiz meduza, dengiz oti | `hack-016` — Telefon: tez skrinshot, uzun skrinshot, ekranni yozish |
+| 17 | `fakt-017` — Xiva, Shahrisabz, Termiz | `hack-017` — qisqa uchrashuv, 2 daqiqa qoidasi, kechqurun reja |
 
 Keyingi hafta mavzulari va qoidalar: Sharpa repodagi `promo/fakt/PLAN.md`.
 
