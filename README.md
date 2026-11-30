@@ -30,6 +30,7 @@ Kuniga 2 ta: ertalab «fakt» (🧠), kechqurun «hack» (💡). Izoh — `capti
 | 15 | `fakt-015` — Kosmos: Saturn suzadi, Yupiter, Venerada kun > yil | `hack-015` — Telegram: chatni qadash, tez reaksiya, o‘yinlar (soft) |
 | 16 | `fakt-016` — Dengiz: ko‘k kit yuragi, miyasiz meduza, dengiz oti | `hack-016` — Telefon: tez skrinshot, uzun skrinshot, ekranni yozish |
 | 17 | `fakt-017` — Xiva, Shahrisabz, Termiz | `hack-017` — qisqa uchrashuv, 2 daqiqa qoidasi, kechqurun reja |
+| 18 | `fakt-018` — til xaritasi afsonasi, uzangi suyagi, ko'z qisish | `hack-018` — ommaviy Wi-Fi, yangilanishlar, ikki bosqichli tekshiruv |
 
 Keyingi hafta mavzulari va qoidalar: Sharpa repodagi `promo/fakt/PLAN.md`.
 
