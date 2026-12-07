@@ -22,3 +22,14 @@ Videoni har xil uslubda yasash uchun (kinetik matn, o'tishlar, subtitrlar, tayyo
 | `remotion-best-practices`, `remotion-markup`, `remotion-interactivity`, `remotion-captions`, `remotion-create`, `remotion-render` | [remotion-dev/skills](https://github.com/remotion-dev/skills) (commit `10b5cd0`) | React (Remotion) bilan video: animatsiya, vaqt, o'tishlar, subtitrlar, render |
 
 Talablar: Node.js 22+ va FFmpeg (HyperFrames CLI `npx hyperframes`). Remotion'ning o'zi alohida litsenziyaga ega: shaxslar va 3 kishigacha bo'lgan jamoalar uchun bepul, kattaroq kompaniyalarga pullik ([remotion.dev/license](https://remotion.dev/license)).
+
+## Jiddiy, kattalar uchun kontent (hujjatli, kinematografik)
+
+Bolalarcha «kartochka va emoji» ko'rinishidan chiqish uchun: hujjatli film uslubi, jurnalistik tushuntirish, kino titrlari va kattalar auditoriyasi uchun Reels strategiyasi. Hammasi MIT litsenziyali, o'zgartirilmagan.
+
+| Skill | Manba | Nima uchun |
+|---|---|---|
+| `cinematic-film` | [Moh4696/cinematic-skill](https://github.com/Moh4696/cinematic-skill) `bf43556` (`LICENSE-cinematic-skill`) | Diktor ovozli hujjatli film: bitta uzluksiz kamera fotosuratlar, hujjatlar, xaritalar va katta raqamlar ustidan o'tadi; har muhr va raqam diktor so'ziga tushadi. Tarix, true crime, biografiya, ilm-texnika |
+| `vox-explainer`, `title-sequence-3d`, `reference-to-motion`, `reel-export`, `animated-chart`, `milestone-reveal`, `motion-effects`, `motion-brief-writer`, `motion-prompt-writer`, `brand-intake` | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) `229022e` (`LICENSE-motion-graphics-skills`) | Vox uslubidagi hujjatli tushuntirish (yirtilgan qog'oz, halftone, qalin shrift), kinematografik 3D titr, yoqqan videodan sahna rejasi, jonli grafik/raqamlar, Reels formatiga to'g'ri eksport (xavfsiz zona) |
+| `storycraft` | [mblode/video-studio](https://github.com/mblode/video-studio) `429df91` (`LICENSE-video-studio.md`) | Hikoya qurish (Pixar'ning 22 qoidasi, beat sheet, ssenariy). Ba'zi havolalari shu repodagi `seedance` skill'iga ishora qiladi — u olinmagan (pullik AI video xizmati) |
+| `viral-instagram-reels`, `viral-short-form`, `viral-short-form-ideas`, `viral-captions-and-ctas` | [vyralcontent/content-skills](https://github.com/vyralcontent/content-skills) `349e495` (`LICENSE-vyral-content-skills`) | Begona auditoriyaga yetadigan Reels ssenariysi, nega Reel «yiqilgani»ni tahlil, ko'p g'oya, saqlash va ulashishga olib keladigan izoh/ekran matni |
