@@ -10,3 +10,15 @@ Bu papkadagi skill'lar Claude bilan Instagram Reels kontentini rejalashtirish, h
 
 `ig-audience-insights` va `ig-hook-extractor` raqobatchilar postlarini avtomatik o'qish uchun ixtiyoriy Apify kalitini ishlatadi (`APIFY_TOKEN`); kalitsiz ham ishlaydi (havola/skrinshot bilan).
 Strategiya va raqamlar: `docs/kontent-strategiya.md`.
+
+## Video va animatsiya skill'lari
+
+Videoni har xil uslubda yasash uchun (kinetik matn, o'tishlar, subtitrlar, tayyor bloklar, mashhur video uslublari). O'zgartirilmagan holda olingan.
+
+| Skill | Manba | Nima uchun |
+|---|---|---|
+| `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`, `style-sampling`, `reverse-any-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) `skills/` (Apache-2.0, `LICENSE-hyperframes`, commit `c643c1d`) | HTML'dan video: animatsiya, render, ~450 ta tayyor blok (o'tishlar, kinetik matn, subtitr, grafik), musiqa/ovoz/effektlar, tayyor uslublar (Finance/Science/Collage explainer), boshqa videoni qayta yasash |
+| `motion-doctrine`, `cut-the-curve`, `seam-craft`, `captions-overlay` | o'sha repo, `.claude/skills/` | Harakat qoidalari: sahnalar bitta uzluksiz kamera harakatidek ko'rinishi, zoom/blur o'tishlar, kaskadli kirish, subtitr joylashuvi |
+| `remotion-best-practices`, `remotion-markup`, `remotion-interactivity`, `remotion-captions`, `remotion-create`, `remotion-render` | [remotion-dev/skills](https://github.com/remotion-dev/skills) (commit `10b5cd0`) | React (Remotion) bilan video: animatsiya, vaqt, o'tishlar, subtitrlar, render |
+
+Talablar: Node.js 22+ va FFmpeg (HyperFrames CLI `npx hyperframes`). Remotion'ning o'zi alohida litsenziyaga ega: shaxslar va 3 kishigacha bo'lgan jamoalar uchun bepul, kattaroq kompaniyalarga pullik ([remotion.dev/license](https://remotion.dev/license)).
