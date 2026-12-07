@@ -32,6 +32,7 @@ Kuniga 2 ta: ertalab «fakt» (🧠), kechqurun «hack» (💡). Izoh — `capti
 | 17 | `fakt-017` — Xiva, Shahrisabz, Termiz | `hack-017` — qisqa uchrashuv, 2 daqiqa qoidasi, kechqurun reja |
 | 18 | `fakt-018` — til xaritasi afsonasi, uzangi suyagi, ko'z qisish | `hack-018` — ommaviy Wi-Fi, yangilanishlar, ikki bosqichli tekshiruv |
 | 19 | `fakt-019` — Samarqand qog'ozi, g'ildirak, kompas | `hack-019` — chat papkalari, saqlangan xabarlar, vaqt kapsulasi (soft) |
+| 20 | — | `hack-020` — **yangi format** (bitta g‘oya, 22 s): «Bu Telegram Premium sovg‘asi emas!» firibgarlik ogohlantirishi |
 
 Keyingi hafta mavzulari va qoidalar: Sharpa repodagi `promo/fakt/PLAN.md`.
 
