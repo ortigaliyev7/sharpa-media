@@ -46,7 +46,7 @@ Yasalishi: [Sharpa](https://github.com/ortigaliyev7/Sharpa) repodagi `promo/vaqt
 |---|---|
 | 1 | Xronopolis |
 | 2 | Izquvar |
+| 3 | — | `skaner-001` — **yangi uslub «radar-skan»** (29 s): soxta havola manzilini o'qish. Uslub: Lemo-Opuscar dark-documentary (spetsifikatsiya CC-BY-NC). Yasalishi: Sharpa `promo/radar/` |
 | 3 | Tishli g‘ildiraklar |
 | 4 | Qaror |
 | 5 | Xotima (OXIRI?) |
-
