@@ -34,6 +34,8 @@ Kuniga 2 ta: ertalab «fakt» (🧠), kechqurun «hack» (💡). Izoh — `capti
 | 19 | `fakt-019` — Samarqand qog'ozi, g'ildirak, kompas | `hack-019` — chat papkalari, saqlangan xabarlar, vaqt kapsulasi (soft) |
 | 20 | — | `hack-020` — **yangi format** (bitta g‘oya, 22 s): «Bu Telegram Premium sovg‘asi emas!» firibgarlik ogohlantirishi |
 | 21 | — | `chat-001` — **yangi uslub «chat»** (28 s): xaridor SMS kodni so'raydi → «TO'XTANG!». Yasalishi: Sharpa `promo/chat/` |
+| 22 | — | `skaner-001` — **yangi uslub «radar-skan»** (29 s): soxta havola manzilini o'qish. Uslub: Lemo-Opuscar dark-documentary (spetsifikatsiya CC-BY-NC). Yasalishi: Sharpa `promo/radar/` |
+| 23 | — | `tubsiz-001` — **yangi uslub «3D film»** (21.7 s): o'chirilgan xabar tubsizlikka qulaydi, Sharpa ushlab qoladi. Yasalishi: Sharpa `promo/tubsiz/` (Blender) |
 
 Keyingi hafta mavzulari va qoidalar: Sharpa repodagi `promo/fakt/PLAN.md`.
 
@@ -46,7 +48,6 @@ Yasalishi: [Sharpa](https://github.com/ortigaliyev7/Sharpa) repodagi `promo/vaqt
 |---|---|
 | 1 | Xronopolis |
 | 2 | Izquvar |
-| 3 | — | `skaner-001` — **yangi uslub «radar-skan»** (29 s): soxta havola manzilini o'qish. Uslub: Lemo-Opuscar dark-documentary (spetsifikatsiya CC-BY-NC). Yasalishi: Sharpa `promo/radar/` |
 | 3 | Tishli g‘ildiraklar |
 | 4 | Qaror |
 | 5 | Xotima (OXIRI?) |
