@@ -36,6 +36,7 @@ Kuniga 2 ta: ertalab «fakt» (🧠), kechqurun «hack» (💡). Izoh — `capti
 | 21 | — | `chat-001` — **yangi uslub «chat»** (28 s): xaridor SMS kodni so'raydi → «TO'XTANG!». Yasalishi: Sharpa `promo/chat/` |
 | 22 | — | `skaner-001` — **yangi uslub «radar-skan»** (29 s): soxta havola manzilini o'qish. Uslub: Lemo-Opuscar dark-documentary (spetsifikatsiya CC-BY-NC). Yasalishi: Sharpa `promo/radar/` |
 | 23 | — | `tubsiz-001` — **yangi uslub «3D film»** (21.7 s): o'chirilgan xabar tubsizlikka qulaydi, Sharpa ushlab qoladi. Yasalishi: Sharpa `promo/tubsiz/` (Blender) |
+| 24 | — | `qulf-001` — «3D film» (30.7 s): seyf eshigi, SMS kod va ikki bosqichli tekshiruv. Yasalishi: Sharpa `promo/qulf/` (Blender) |
 
 Keyingi hafta mavzulari va qoidalar: Sharpa repodagi `promo/fakt/PLAN.md`.
 
