@@ -38,6 +38,7 @@ Kuniga 2 ta: ertalab «fakt» (🧠), kechqurun «hack» (💡). Izoh — `capti
 | 23 | — | `tubsiz-001` — **yangi uslub «3D film»** (21.7 s): o'chirilgan xabar tubsizlikka qulaydi, Sharpa ushlab qoladi. Yasalishi: Sharpa `promo/tubsiz/` (Blender) |
 | 24 | — | `qulf-001` — «3D film» (30.7 s): seyf eshigi, SMS kod va ikki bosqichli tekshiruv. Yasalishi: Sharpa `promo/qulf/` (Blender) |
 | 25 | — | `arvoh-001` — «3D film» (30.2 s): Sharpa oq arvohi o'chirilgan va tahrirlangan xabarni gologrammada qaytaradi. Yasalishi: Sharpa `promo/arvoh/` (Blender) |
+| 26 | — | `hammasi-001` — «3D film» (35.5 s): «Hammasi yaxshi». Ota o'chirgan «kasalxonadaman» xabari oltin choklar bilan tiklanadi; yoqish bosqichlari yo'l belgilarida, Premium kerakligi aytiladi. Yasalishi: Sharpa `promo/hammasi/` (Blender) |
 
 Keyingi hafta mavzulari va qoidalar: Sharpa repodagi `promo/fakt/PLAN.md`.
 
